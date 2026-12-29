@@ -1,0 +1,4 @@
+interface:
+  display_name: "BLF 解码与 MATLAB 绘图"
+  short_description: "用 DBC 解码 CAN 报文，保留原始时间戳并导出数据和曲线图"
+  default_prompt: "使用 $blf-to-matlab-plot 从 BLF 和配套 DBC 提取扭矩与转速，分图显示并导出 CSV、PNG、PDF 和 FIG。"

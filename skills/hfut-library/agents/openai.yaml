@@ -1,0 +1,4 @@
+interface:
+  display_name: "合工大图书馆检索"
+  short_description: "通过合工大 WebVPN 在校订数据库中检索论文并核验 PDF 全文"
+  default_prompt: "使用 $hfut-library 在合工大图书馆数据库中检索论文并下载获授权的 PDF。"
