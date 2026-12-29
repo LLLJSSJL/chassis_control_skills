@@ -3,12 +3,15 @@
 import hashlib
 import json
 import stat
+import sys
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from tools import build_index as index
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "router" / "chassis-skills" / "scripts"))
+import catalog_build as index
 
 
 class IndexTests(unittest.TestCase):

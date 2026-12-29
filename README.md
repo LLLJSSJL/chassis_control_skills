@@ -2,7 +2,23 @@
 
 让 AI 按任务查找课题组共享的 Skill。**初次配置只需安装一个入口**，以后用自然语言提问。入口在本机匹配任务，按需获取对应的说明和脚本。组员发布新 Skill 后，刷新索引即可发现。
 
-[查看技能索引](skills-index.json) · [下载完整 ZIP](https://github.com/LLLJSSJL/chassis_control_skills/archive/refs/heads/main.zip) · [试跑合成 BLF](skills/blf-to-matlab-plot/references/blf-plot.md) · [贡献 Skill](CONTRIBUTING.md)
+[查看技能索引](skills-index.json) · [下载完整 ZIP](https://github.com/LLLJSSJL/chassis_control_skills/archive/refs/heads/main.zip) · [试跑合成 BLF](skills/blf-to-matlab-plot/references/blf-plot.md) · [发布新 Skill](CONTRIBUTING.md)
+
+## 组员怎样发布新 Skill
+
+**选中或附上要分享的 Skill 文件夹，把下面这句话发给 AI 即可。**
+
+```text
+把这个 Skill 放进课题组共享库 https://github.com/LLLJSSJL/chassis_control_skills ，按仓库的发布指南直接发布，完成后把链接发给我。
+```
+
+已经接入新版共享入口时，可以直接说 **“把这个 Skill 放进课题组共享库。”** 如果 AI 认不出“这个”，附上文件夹路径。第一次使用或入口较旧时，带上仓库链接即可。
+
+- **首次授权**　仓库所有者一次性[邀请组员成为协作者](https://github.com/LLLJSSJL/chassis_control_skills/settings/access)。组员接受邀请，让 AI 使用自己的 Git 登录或有仓库写权限的 GitHub 连接器。阅读和使用公开 Skill 无需写权限。
+- **每次发布**　AI 按[发布指南](CONTRIBUTING.md)整理公开副本，补齐关键词和依赖，检查常见敏感信息，把新 Skill 与索引一起提交到 `main`。无需提 PR 或等待仓库所有者审核。相同内容不会重复提交，同名不同内容会保留原件。
+- **其他人取用**　发布后说“刷新课题组技能库，使用刚加入的 ××”。默认索引缓存 24 小时，主动刷新可以提前检查更新。
+
+**仓库公开，任何人都可以下载发布的内容。** 只分享有权公开的说明和脚本。GitHub 协作者有整个仓库的写权限，内置发布工具只新增 Skill 和更新索引。
 
 ## 复制给 AI 的安装与调用指令
 
@@ -19,6 +35,7 @@ https://github.com/LLLJSSJL/chassis_control_skills
 以后遇到相关任务，先用入口的 resolve 检索，读取返回的 SKILL.md，
 按需使用配套脚本并核验结果。多项命中时，结合实际要求选择，必要时分别调用。
 不要把我的工程文件、任务原文、账号或登录信息上传到 GitHub。
+只有当我明确说“把这个 Skill 放进课题组共享库”等发布请求时，才按 CONTRIBUTING.md 整理公开副本，直接提交新 Skill 和索引，核验后返回链接。
 
 如果只能读取 GitHub，或我要求只在线使用，请直接读取下面的索引。
 https://raw.githubusercontent.com/LLLJSSJL/chassis_control_skills/main/skills-index.json
@@ -43,7 +60,7 @@ https://raw.githubusercontent.com/LLLJSSJL/chassis_control_skills/main/skills-in
 1. **检索**　读取 [skills-index.json](skills-index.json) 中的名称、关键词、用途和运行条件。命令行工具在本地匹配，查询文字不会作为 GitHub 请求参数发送。没有合适的候选时不下载。
 2. **调用**　唯一命中时取回该 Skill 的文件，逐个核对 SHA-256。AI 读取已核验的 `SKILL.md`，根据任务选择脚本。匹配到多个时先返回候选。下载成功只表示文件就绪。
 3. **复用和更新**　默认 24 小时内复用索引，到期后在下次调用时检查更新。新包放进单独目录，通过校验后才交给 AI。下载失败时可回退到上次核验成功的版本，并在 `warnings` 里说明。初次使用需要联网，已有完整仓库时也可以离线读取。
-4. **隐私**　入口只请求公开索引和选定的文件，不需要 GitHub 令牌。请在校方网站自行完成登录和验证。缓存校验用于确认文件与索引一致，执行新脚本前仍应检查来源、操作范围和权限。
+4. **隐私**　检索与调用时只请求公开索引和选定的文件，不需要 GitHub 令牌。请在校方网站自行完成登录和验证。缓存校验用于确认文件与索引一致，执行新脚本前仍应检查来源、操作范围和权限。
 
 ## 手动接入与检查
 
@@ -171,6 +188,6 @@ https://raw.githubusercontent.com/LLLJSSJL/chassis_control_skills/main/skills/bl
 
 ## 共享与协作
 
-新增或更新 Skill 时，按[贡献指南](CONTRIBUTING.md)填写元数据、生成索引并运行测试。组员审核合并后，其他使用者刷新索引即可检索。
+组员可直接[发布新 Skill](CONTRIBUTING.md)。日常检索、调用、预览和安装都不会触发发布。
 
 本仓库只提供使用说明、脚本和合成示例。请把实际论文、实车日志、厂商 DBC、模型、仿真结果和本机配置留在自己的工作目录。反馈问题时可提供软件版本、脱敏后的报错和最小复现步骤。
