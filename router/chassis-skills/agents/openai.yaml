@@ -1,0 +1,6 @@
+interface:
+  display_name: "底盘控制共享技能库"
+  short_description: "按任务检索合工大文献与 MATLAB 绘图等技能，按需缓存并调用"
+  default_prompt: "请用 $chassis-skills 匹配当前任务，读取对应 Skill 并执行。若未给出任务，请列出可用技能及运行条件。"
+policy:
+  allow_implicit_invocation: true

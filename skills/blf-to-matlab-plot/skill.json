@@ -1,0 +1,17 @@
+{
+  "title": "BLF 到 MATLAB 画图",
+  "version": "1.0.0",
+  "keywords": [
+    "BLF", "DBC", "MATLAB", "Simulink", "SLX", "R2020b", "R2023b",
+    "CAN", "CAN 报文", "CAN 总线", "CAN 日志", "CAN FD", "报文解码",
+    "报文回放", "离线回放", "模型回放", "离线仿真", "批量仿真", "CSV",
+    "画图", "绘图", "画曲线", "绘制曲线", "曲线对比", "时序图", "波形图",
+    "MATLAB plot", "decode CAN", "CAN log", "CAN bus", "replay BLF",
+    "plot signals", "plot data", "signal logging"
+  ],
+  "requires": [
+    "Windows 和 MATLAB R2020b 或 R2023b",
+    "BLF 读写需要 Vehicle Network Toolbox，解码需要匹配的 DBC 或可信信号定义",
+    "仅在模型回放或仿真时需要 Simulink"
+  ]
+}

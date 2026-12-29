@@ -1,0 +1,17 @@
+{
+  "title": "合工大查文献",
+  "version": "1.0.0",
+  "keywords": [
+    "合肥工业大学", "合工大", "HFUT", "WebVPN", "校园 VPN", "图书馆",
+    "论文", "文献", "查文献", "查论文", "找论文", "找几篇", "查几篇",
+    "查找文献", "检索文献", "文献检索", "学术检索", "期刊论文", "论文全文",
+    "半轴扭矩观测论文", "下载全文", "获取全文", "DOI", "IEEE Xplore", "IEEE",
+    "ScienceDirect", "Science Direct", "中国知网", "知网", "CNKI",
+    "literature search", "literature review", "research papers", "find papers",
+    "search papers", "download papers", "full text"
+  ],
+  "requires": [
+    "使用者本人的合工大图书馆访问权限",
+    "支持后台网页操作的 AI 助手，登录和人机验证由使用者在官网完成"
+  ]
+}
